@@ -1,0 +1,15 @@
+FFmpeg WebAssembly core 0.12.10 (GPL-2.0-or-later), wrapper 0.12.15 (MIT).
+The distributed files exactly match the official npm releases.
+Upstream release v12.15, commit 71aa99d37c02a7b4c435275ca9ef50e612f6efa1:
+https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v12.15
+Runtime: FFmpeg 5.1.4, Emscripten 3.1.40, single-thread, --enable-gpl.
+
+Upstream source and build materials are available as a separate release asset:
+https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/download/v0.8.23-s3/FFmpeg_Core_0.12.10_Source.zip
+SHA256: 11f41642de0a0d39b74d25f6a58aa6b69f9be38b4e96aae8d4f250e61201b72c
+
+The archive contains the release source, original build scripts, FFmpeg source,
+all named library sources, Emscripten/SDL2 sources, source checksums and observed
+build configuration. SOURCE_PROVENANCE.json documents the verification, including
+the limits of historical branch resolution. The source archive is supplied under
+the original upstream licenses, independently of the STERN OS license.

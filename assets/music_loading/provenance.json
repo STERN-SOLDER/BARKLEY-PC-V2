@@ -1,0 +1,18 @@
+{
+  "source_sha256": {
+    "1.png": "4d28c83207f02554377608fad3c0116fd548449143ad0057628f956b36d9ebf3",
+    "MP3.png": "61f8cbe1369738b90ea8e4b5a5c23f98dc158e9db31218fc9d67d2dd420120fa",
+    "2.png": "38c49dfb70966ea347a41c05fd971322dd41b8ecc14e60c81901c173639180dd"
+  },
+  "canvas": [
+    320,
+    240
+  ],
+  "cat_transform_full_resolution": [
+    1504,
+    72,
+    1696,
+    2016
+  ],
+  "static_layout": "MP3.png downsampled unchanged; only battery, percent and progress are dynamic"
+}

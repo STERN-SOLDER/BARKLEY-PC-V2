@@ -1,0 +1,37 @@
+{
+  "ffmpeg-core.js": {
+    "url": "https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd/ffmpeg-core.js",
+    "bytes": 112059,
+    "sha256": "b266ab5b952555881dd6310663986994a182acb2b7ff25cf10a25f7a37ac2b21"
+  },
+  "ffmpeg-core.wasm": {
+    "url": "https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/dist/umd/ffmpeg-core.wasm",
+    "bytes": 32232419,
+    "sha256": "9f57947a5bd530d8f00c5b3f2cb2a3492faa7e5d823315342d6a8656d0a6b7b7"
+  },
+  "core-package.json": {
+    "url": "https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.10/package.json",
+    "bytes": 943,
+    "sha256": "2d55b1f6df4c62955f286ae41b7ca6b27bb4165136ca7572d4101abe147695e0"
+  },
+  "ffmpeg.js": {
+    "url": "https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.12.15/dist/umd/ffmpeg.js",
+    "bytes": 4420,
+    "sha256": "ad4cfe957589995dea03fc8de1fd5e9f5cb4558a7282913172203082a65bbfaa"
+  },
+  "814.ffmpeg.js": {
+    "url": "https://cdn.jsdelivr.net/npm/@ffmpeg/ffmpeg@0.12.15/dist/umd/814.ffmpeg.js",
+    "bytes": 3177,
+    "sha256": "976f4174ae7da80c0d4f9523ee6dde3ecbce7dc2ee392b2a5322049abb9b8627"
+  },
+  "WRAPPER-LICENSE": {
+    "url": "https://raw.githubusercontent.com/ffmpegwasm/ffmpeg.wasm/main/LICENSE",
+    "bytes": 1066,
+    "sha256": "3e123e29517d76504ffce77b3f8e2ccffd4712493f27694b0aba3e376676459f"
+  },
+  "GPL-2.0.txt": {
+    "url": "https://raw.githubusercontent.com/FFmpeg/FFmpeg/n5.1.4/COPYING.GPLv2",
+    "bytes": 18092,
+    "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+  }
+}

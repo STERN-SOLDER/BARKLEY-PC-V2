@@ -1,0 +1,15 @@
+{
+  "native_canvas": [
+    320,
+    240
+  ],
+  "source_sha256": {
+    "5.png": "4fed9cec12d05e8afe3ec584a1d026dbd9f7a673a68cc37e79afc3456ea1b8f1",
+    "3.png": "bdb447111b0b3f26ec942f4440919aca03d2118494c5758f612846e59fc3f309",
+    "4.png": "449c75ca3bf25a514fb7ffa47a53a8bb62863dc3627dad98fe018db06227eba5",
+    "1.png": "6e88de8e65790a5d75db791b89b797a18bb30ac0973925e2a9f3e28abad5e93a",
+    "0.png": "cc7c7b85306fadcb26e8f32e27464405a6c5d7c0bfe64bc4a9db1489679f4ffc",
+    "2.png": "a75c391a1b61b75417d641973a61196823461b26cac32493474b9f695ae3ed02"
+  },
+  "layout": "unchanged reference downsampled; real QR/session/battery and transfer state are dynamic"
+}

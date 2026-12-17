@@ -1,0 +1,22 @@
+{
+  "font": [
+    "STERN Display",
+    "Heavy"
+  ],
+  "source_sha256": {
+    "logo_reference.png": "2fe75d6ba9c94b94714914e1c702aad42491ba5dcc986a1c98f1c9804c138a5f",
+    "rail_reference.png": "c713f57d18c7bcda96fe1b67bfd0a9390030bc9d614bdd3d269c50f900519474",
+    "STERN_Display_Heavy.ttf": "70a9d34a3c3cdaea93f539ed6daed615a71403692b723e193331c27fe4c862c8"
+  },
+  "glyphs": 161,
+  "font_bytes": 232434,
+  "font_height": 74,
+  "logical_height": 52,
+  "baseline": 60,
+  "rail_source_box": [
+    215,
+    1150,
+    440,
+    1220
+  ]
+}

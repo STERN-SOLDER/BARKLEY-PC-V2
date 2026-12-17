@@ -1,0 +1,9 @@
+.pio/
+.vscode/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+*.key
+*.pem

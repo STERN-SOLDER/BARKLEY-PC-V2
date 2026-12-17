@@ -1,0 +1,10 @@
+{
+  "package": "intelhex",
+  "version": "2.3.0",
+  "license": "BSD-3-Clause",
+  "wheel": "intelhex-2.3.0-py2.py3-none-any.whl",
+  "sha256": "87cc5225657524ec6361354be928adfd56bcf2a3dcc646c40f8f094c39c07db4",
+  "source": "https://pypi.org/project/intelhex/2.3.0/",
+  "upstream": "https://github.com/python-intelhex/intelhex",
+  "note": "Unmodified pure-Python wheel; license and sources are inside. Host flasher only; not linked into firmware."
+}

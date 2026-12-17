@@ -1,0 +1,39 @@
+{
+  "source_sha256": {
+    "cat.png": "c1441b4199ad5ffe284e5b755c99aa52da0cbc8f03563e1b88d87b9c4349859d",
+    "zzz.png": "203d741223dfcaece47e402cee97b597308df61d837471fc811d5e162cc4a490",
+    "reference.png": "9c8e6d57276b2ac3d39947021298d6412485333d8ec6752430912c67a773697b",
+    "moon.png": "088b7657283031cd64ba47415a0ce703d4edf813ca9495533ec4374c137e1a19"
+  },
+  "canvas": [
+    320,
+    240
+  ],
+  "cat_transform": [
+    123,
+    38,
+    187,
+    196
+  ],
+  "dynamic_regions": {
+    "bar": [
+      0,
+      188,
+      320,
+      228
+    ],
+    "percent": [
+      86,
+      174,
+      123,
+      188
+    ],
+    "battery": [
+      263,
+      1,
+      320,
+      24
+    ]
+  },
+  "static_layout": "exact reference resized with Lanczos; no rearrangement"
+}

@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "3.png": "fc7d6073c4ebba7395c108dd4e3ec598d5193a22d88e26aed7b59a3abda96a00",
+    "1.png": "7053e237a2691286da169ce142172da4660c6ee155e1c0d07530497d1a74b84d",
+    "2.png": "7d8749612fbd1dd9c2bba12a604808ca06a60593177cf4d30c6612cf5fc19157"
+  },
+  "cat_transform_full_resolution": [
+    1512,
+    194,
+    1673,
+    1981
+  ],
+  "canvas": [
+    320,
+    240
+  ],
+  "layout": "unchanged1.png scaled with Lanczos; dynamic battery,percent,bar only"
+}

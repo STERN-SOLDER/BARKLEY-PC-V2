@@ -1,0 +1,5 @@
+STERN Display Heavy — original typeface supplied by STERN SOLDER.
+Copyright (c) 2026 Dmitrii Shalagurov (STERN SOLDER).
+The TTF, its editable outline source, and derived font bitmap assets
+are subject to the Noncommercial Project License in the repository's
+root LICENSE file. Commercial use requires prior written permission.

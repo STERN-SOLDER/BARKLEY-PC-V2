@@ -1,0 +1,31 @@
+{
+  "address": "0x810000",
+  "bytes": 10221877,
+  "sha256": "2f6e3e9523f9b417a0b0e0e4340a4f5544f9d437639fa8e4766029be8b07c626",
+  "assets": {
+    "ffmpeg.js": {
+      "offset": 4096,
+      "gzip_bytes": 1902,
+      "original_bytes": 4420,
+      "sha256": "ad4cfe957589995dea03fc8de1fd5e9f5cb4558a7282913172203082a65bbfaa"
+    },
+    "814.ffmpeg.js": {
+      "offset": 5998,
+      "gzip_bytes": 1451,
+      "original_bytes": 3177,
+      "sha256": "976f4174ae7da80c0d4f9523ee6dde3ecbce7dc2ee392b2a5322049abb9b8627"
+    },
+    "ffmpeg-core.js": {
+      "offset": 7449,
+      "gzip_bytes": 29515,
+      "original_bytes": 112059,
+      "sha256": "b266ab5b952555881dd6310663986994a182acb2b7ff25cf10a25f7a37ac2b21"
+    },
+    "ffmpeg-core.wasm": {
+      "offset": 36964,
+      "gzip_bytes": 10184913,
+      "original_bytes": 32232419,
+      "sha256": "9f57947a5bd530d8f00c5b3f2cb2a3492faa7e5d823315342d6a8656d0a6b7b7"
+    }
+  }
+}
