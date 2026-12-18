@@ -37,8 +37,9 @@ These independent applications must be installed on the microSD card. They are d
 | Music | 2.4.14-s3 | `mp3_player.bin` |
 | Image viewer | 1.1.14-s3 | `images.bin` |
 | Video player | 1.0.11-s3 | `video_player.bin` |
+| GBA Player (experimental, separate GPL release) | 0.2.20-s3 | `gba_player.bin` |
 
-After installation, the additional apps appear in the main menu. GBA emulation is demonstrated in the build video but is not bundled in this initial software release.
+After installation, the additional apps appear in the main menu. GBA Player is offered separately as an experimental GPL-licensed application, compatible with OS 0.8.23-s3. It is not included in the standard three-app bundle.
 
 ## How STERN OS works
 
@@ -63,13 +64,16 @@ Download the latest V2 firmware or applications directly below. Previous version
 | Download | What it contains |
 | --- | --- |
 | **[STERN OS — USB firmware](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/latest/download/BARKLEY_PC_V2_USB_Firmware.zip)** | Main firmware, flashing helper and converter data |
-| **[All applications — SD card ZIP](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/latest/download/BARKLEY_PC_V2_All_Apps.zip)** | Copy the extracted `apps` folder to the microSD root |
+| **[Standard applications — SD card ZIP](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/latest/download/BARKLEY_PC_V2_All_Apps.zip)** | Copy the extracted `apps` folder to the microSD root |
 
 | Application | Wi-Fi installation (BIN) | Manual SD installation (ZIP) |
 | --- | --- | --- |
 | Music | [Download BIN](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/latest/download/mp3_player.bin) | [Download ZIP](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/latest/download/BARKLEY_PC_V2_Music.zip) |
 | Image viewer | [Download BIN](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/latest/download/images.bin) | [Download ZIP](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/latest/download/BARKLEY_PC_V2_Images.zip) |
 | Video player | [Download BIN](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/latest/download/video_player.bin) | [Download ZIP](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/latest/download/BARKLEY_PC_V2_Video.zip) |
+| GBA Player (experimental) | [Download BIN](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/download/v0.8.23-s3/gba_player.bin) | [Download ZIP](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/download/v0.8.23-s3/BARKLEY_PC_V2_GBA.zip) |
+
+GBA Player is a separately licensed application. [Corresponding GPL source](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/download/v0.8.23-s3/GBA_Player_Source_0.2.20-s3.zip).
 
 For the first installation, download the USB firmware and All Applications ZIPs. **Extract ZIP files before use.** If installing wirelessly, download the individual BIN directly; no extraction or separate checksum is required. Download before joining the cyberdeck's Wi-Fi.
 
@@ -249,9 +253,17 @@ Open **Video converter** in the web interface, select a video on your computer o
 
 Conversion runs in the browser, not on the ESP32-S3. Actual playback performance depends on resolution, compression, frame rate and card speed. Try a lower frame rate when a video is too demanding.
 
-### GBA emulation (not included in this release)
+### GBA emulation — experimental
+GBA Player 0.2.20-s3 uses gpSP and the Xtensa Dynarec backend. Install it as an independent app from the download table above. Put your own uncompressed `.gba` files in `/roms/gba/`. The app preserves saves in `/saves/gba/`. No commercial ROMs or proprietary BIOS files are supplied.
+- The application opens its game list after scanning microSD. Select a game and press Enter to launch it.
+- Select a ROM in **GBA Games** and press F to add it to **Favorites**. A star marks a favorite. Open Favorites from the rotating game list or pause menu, and press F to remove a favorite with a Yes/No confirmation. This cannot delete ROMs or game saves. Favorites are stored under `/saves/gba/favorites/` on the microSD.
+- **Controls** opens the in-app keyboard diagram from the game list or pause menu. **Key vibration ON/OFF** in the pause menu controls only the GBA Player's button feedback, leaving the main OS preference and encoder feedback unchanged. The system-wide haptic and energy-saving gates still apply.
+- I recommend disabling sound in the pause menu (**Sound OFF (fast)**) for better performance. Speed and compatibility vary by game.
+- S/X/Z/C are the directional controls. Enter, Space or F is A. Shift is B. E/R are L/R; Tab/Ctrl are Start/Select. Esc opens the pause menu.
+- The previous 0.2.18-s3 build launched games on the author’s device. This update fixes the initial menu drawing/input sequence; hardware validation of the changed startup is pending.
+![GBA Player keyboard and controls](docs/media/gba-keyboard.svg)
 
-The GBA emulator is shown in the project video but its BIN and source are not included in this first release. When it is released separately, I recommend disabling sound in its pause menu (**Sound OFF (fast)**) for better performance. Compatibility and speed vary between games. Commercial ROMs are not provided.
+- The separately provided source package uses its own GPL licensing. The main STERN OS and other applications retain the project license.
 
 The metal tin may reduce wireless range. This is an experimental microcontroller project, and some software features are still being developed. This is not a Linux PC, phone or replacement for a modern computer.
 
@@ -294,4 +306,4 @@ If you would like to support the development of STERN OS and my future projects,
 
 Thank you for supporting the project.
 
-<sub>License: [Noncommercial project license](LICENSE). Personal use and noncommercial modifications are welcome; commercial use requires prior written permission. [Third-party notices](THIRD_PARTY_NOTICES.md) and [FFmpeg source](docs/FFMPEG_SOURCE.md) apply separately.</sub>
+<sub>License: [Noncommercial project license](LICENSE). Personal use and noncommercial modifications are welcome; commercial use requires prior written permission. [Third-party notices](THIRD_PARTY_NOTICES.md) , [FFmpeg source](docs/FFMPEG_SOURCE.md), and the separately licensed [GBA Player source](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/download/v0.8.23-s3/GBA_Player_Source_0.2.20-s3.zip) apply independently.</sub>

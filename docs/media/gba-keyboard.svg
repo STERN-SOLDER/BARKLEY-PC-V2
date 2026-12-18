@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660">
+<rect width="1000" height="660" fill="#101419"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="48" fill="#e8edf1" font-size="19" font-weight="bold">STERN OS / BARKLEY PC V2</text>
+<text x="40" y="90" fill="#f8fafc" font-size="32" font-weight="bold">GBA Player controls</text>
+<text x="40" y="121" fill="#62df80" font-size="17">Green outline = active game key · Default keyboard layer</text>
+<rect x="40" y="150" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="112.5" y="182" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">Q</text>
+<text x="112.5" y="214" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">PAUSE</text>
+<rect x="195" y="150" width="145" height="84" rx="8" fill="#151d23" stroke="#485762" stroke-width="2.5"/>
+<text x="267.5" y="201" font-size="20" font-weight="bold" fill="#71828c" text-anchor="middle">W</text>
+<rect x="350" y="150" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="422.5" y="182" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">E</text>
+<text x="422.5" y="214" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">L</text>
+<rect x="505" y="150" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="577.5" y="182" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">R</text>
+<text x="577.5" y="214" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">R</text>
+<rect x="660" y="150" width="145" height="84" rx="8" fill="#151d23" stroke="#485762" stroke-width="2.5"/>
+<text x="732.5" y="201" font-size="20" font-weight="bold" fill="#71828c" text-anchor="middle">T</text>
+<rect x="815" y="150" width="145" height="84" rx="8" fill="#151d23" stroke="#485762" stroke-width="2.5"/>
+<text x="887.5" y="201" font-size="20" font-weight="bold" fill="#71828c" text-anchor="middle">BACK</text>
+<rect x="40" y="244" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="112.5" y="276" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">A</text>
+<text x="112.5" y="308" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">START</text>
+<rect x="195" y="244" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="267.5" y="276" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">S</text>
+<text x="267.5" y="308" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">UP</text>
+<rect x="350" y="244" width="145" height="84" rx="8" fill="#151d23" stroke="#485762" stroke-width="2.5"/>
+<text x="422.5" y="295" font-size="20" font-weight="bold" fill="#71828c" text-anchor="middle">D</text>
+<rect x="505" y="244" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="577.5" y="276" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">F</text>
+<text x="577.5" y="308" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">A</text>
+<rect x="660" y="244" width="145" height="84" rx="8" fill="#151d23" stroke="#485762" stroke-width="2.5"/>
+<text x="732.5" y="295" font-size="20" font-weight="bold" fill="#71828c" text-anchor="middle">G</text>
+<rect x="815" y="244" width="145" height="84" rx="8" fill="#151d23" stroke="#485762" stroke-width="2.5"/>
+<text x="887.5" y="295" font-size="20" font-weight="bold" fill="#71828c" text-anchor="middle">H</text>
+<rect x="40" y="338" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="112.5" y="370" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">Z</text>
+<text x="112.5" y="402" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">LEFT</text>
+<rect x="195" y="338" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="267.5" y="370" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">X</text>
+<text x="267.5" y="402" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">DOWN</text>
+<rect x="350" y="338" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="422.5" y="370" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">C</text>
+<text x="422.5" y="402" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">RIGHT</text>
+<rect x="505" y="338" width="145" height="84" rx="8" fill="#151d23" stroke="#485762" stroke-width="2.5"/>
+<text x="577.5" y="389" font-size="20" font-weight="bold" fill="#71828c" text-anchor="middle">V</text>
+<rect x="660" y="338" width="145" height="84" rx="8" fill="#151d23" stroke="#485762" stroke-width="2.5"/>
+<text x="732.5" y="389" font-size="20" font-weight="bold" fill="#71828c" text-anchor="middle">B</text>
+<rect x="815" y="338" width="145" height="84" rx="8" fill="#151d23" stroke="#485762" stroke-width="2.5"/>
+<text x="887.5" y="389" font-size="20" font-weight="bold" fill="#71828c" text-anchor="middle">N</text>
+<rect x="40" y="432" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="112.5" y="464" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">CTRL</text>
+<text x="112.5" y="496" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">SELECT</text>
+<rect x="195" y="432" width="145" height="84" rx="8" fill="#151d23" stroke="#485762" stroke-width="2.5"/>
+<text x="267.5" y="483" font-size="20" font-weight="bold" fill="#71828c" text-anchor="middle">FN</text>
+<rect x="350" y="432" width="300" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="500.0" y="464" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">SPACE</text>
+<text x="500.0" y="496" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">A</text>
+<rect x="660" y="432" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="732.5" y="464" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">SHIFT</text>
+<text x="732.5" y="496" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">B</text>
+<rect x="815" y="432" width="145" height="84" rx="8" fill="#151d23" stroke="#62df80" stroke-width="2.5"/>
+<text x="887.5" y="464" font-size="20" font-weight="bold" fill="#f0f4f6" text-anchor="middle">ENTER</text>
+<text x="887.5" y="496" font-size="18" font-weight="bold" fill="#62df80" text-anchor="middle">A</text>
+<text x="40" y="556" fill="#62df80" font-size="18">FPC1: L  ·  FPC2: B  ·  FPC3: A</text>
+<text x="530" y="556" fill="#e8edf1" font-size="18">FPC4: screen  ·  Encoder: volume</text>
+<text x="40" y="594" fill="#e8edf1" font-size="18">Game list: S/X or encoder to move · Enter to select · F to add/remove favorites · R to rescan</text>
+<text x="40" y="625" fill="#a2afb8" font-size="17">Esc: pause or go back · In the guide: Esc or Enter to close</text>
+</g></svg>

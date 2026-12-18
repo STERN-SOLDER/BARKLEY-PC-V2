@@ -9,7 +9,7 @@ STERN OS contains third-party components. Their original license files and attri
 - The test-only stb_image header retains its original notices.
 - The shell menu derives from the author's [original BARKLEY PC V1 repository](https://github.com/STERN-SOLDER/STERN_OS-FOR-CYBERDECK---BARKLEYS-POCKET-TIN-) (src/menu.cpp and menu.h at commit d4a9a2da08343c1a03b720cf7bf30ff54167a90f).
 
-The three included SD applications are Music, Image viewer and Video player. The GBA core is not bundled in this publication candidate.
+The three standard SD applications are Music, Image viewer and Video player. The experimental GBA Player 0.2.20-s3 is distributed separately under GPLv2; its corresponding source (including gpSP, the open replacement BIOS, the Xtensa backend, common code used by that firmware, and retained upstream notices) is available as [GBA Player source](https://github.com/STERN-SOLDER/BARKLEY-PC-V2/releases/download/v0.8.23-s3/GBA_Player_Source_0.2.20-s3.zip). No noncommercial restrictions apply to that separately licensed GBA firmware/source package. The main shell and other application releases retain their existing licenses.
 
 The root LICENSE applies solely to project-owner material. FFmpeg and its
 upstream dependencies retain their own terms; no noncommercial condition
