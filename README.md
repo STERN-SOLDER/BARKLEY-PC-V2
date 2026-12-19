@@ -2,7 +2,7 @@
 
 A custom embedded operating environment for my ESP32-S3 pocket cyberdeck, built inside a Barkleys mint tin.
 
-[![Watch the complete BARKLEY PC V2 build on YouTube](https://i.ytimg.com/vi/jcTlpo0u6W0/maxresdefault.jpg)](https://www.youtube.com/watch?v=jcTlpo0u6W0)
+[![BARKLEY PC V2](assets/STERN%20OS2.png)](https://www.youtube.com/watch?v=jcTlpo0u6W0)
 
 **[Watch the build on YouTube](https://www.youtube.com/watch?v=jcTlpo0u6W0)** · **[Hardware, PCB files and assembly on PCBWay](https://www.pcbway.com/project/shareproject/BARKLEY_PC_V2_ESP32_S3_Pocket_Cyberdeck_Inside_a_Mint_Tin_f1e1f8db.html)** · **[Download and install](#download-the-software)**
 
