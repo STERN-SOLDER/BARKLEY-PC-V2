@@ -15,6 +15,10 @@ The hardware design, component list, mechanical limitations and assembly informa
 >
 > **STERN OS 0.8.23 requires U21 (the Hall-effect sensor) to be removed.** GPIO16 now controls the TFT power switch U1. Do not flash this version with U21 still installed. U1 and R20 must remain; do not bridge the U21 pads. Disconnect battery and USB power before any hardware work.
 
+## Hardware & Assembly Manual
+
+The complete 31-page technical manual includes circuit schematics, PCB layout, power architecture, mechanical design, assembly instructions, firmware installation, and troubleshooting.
+**[Download the complete technical manual (PDF)](docs/BARKLEY_PC_V2_Complete_Manual.pdf)**
 ## Built-in features and installable applications
 
 STERN OS has two types of software. The features below are already built into the main firmware. They do not need to be installed as separate applications.
