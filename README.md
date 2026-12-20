@@ -19,6 +19,10 @@ The hardware design, component list, mechanical limitations and assembly informa
 
 The complete 31-page technical manual includes circuit schematics, PCB layout, power architecture, mechanical design, assembly instructions, firmware installation, and troubleshooting.
 **[Download the complete technical manual (PDF)](docs/BARKLEY_PC_V2_Complete_Manual.pdf)**
+
+## Featured in the Media
+- **Hackster.io** — [A Cyberdeck in Mint Condition](https://www.hackster.io/news/a-cyberdeck-in-mint-condition-d0155e34863f)
+
 ## Built-in features and installable applications
 
 STERN OS has two types of software. The features below are already built into the main firmware. They do not need to be installed as separate applications.
